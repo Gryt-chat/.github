@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/Gryt-chat/gryt/releases"><img src="https://img.shields.io/github/v/release/Gryt-chat/gryt?include_prereleases&style=flat-square&label=release&color=968FF8" alt="Latest release" /></a>
   <a href="https://github.com/Gryt-chat/gryt"><img src="https://img.shields.io/github/stars/Gryt-chat/gryt?style=flat-square&color=968FF8" alt="Stars" /></a>
-  <a href="https://github.com/Gryt-chat/gryt/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-968FF8?style=flat-square" alt="AGPL-3.0" /></a>
+  <a href="https://github.com/Gryt-chat/gryt/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-968FF8?style=flat-square" alt="PolyForm Noncommercial 1.0.0" /></a>
 </p>
 
 <p align="center">
@@ -136,5 +136,5 @@ What sponsoring pays for, the tiers, and everyone who has sponsored:
 [Sponsor Gryt](https://github.com/sponsors/Gryt-chat)
 
 <p align="center">
-  <sub>AGPL-3.0 · Built in Norway · <a href="https://docs.gryt.chat/docs/about/contributing">Contributing</a></sub>
+  <sub>PolyForm Noncommercial · Built in Norway · <a href="https://docs.gryt.chat/docs/about/contributing">Contributing</a></sub>
 </p>
